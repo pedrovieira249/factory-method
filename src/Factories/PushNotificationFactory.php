@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace User\Factorymethod\Factories;
+namespace PedroVieira\FactoryMethod\Factories;
 
-use User\Factorymethod\Contracts\Notification;
-use User\Factorymethod\Contracts\NotificationFactory;
-use User\Factorymethod\Notifications\PushNotification;
+use PedroVieira\FactoryMethod\Contracts\Notification;
+use PedroVieira\FactoryMethod\Contracts\NotificationFactory;
+use PedroVieira\FactoryMethod\Notifications\PushNotification;
 
 /**
  * Creator concreto: responsável por criar notificações via Push.

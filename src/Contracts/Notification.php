@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace User\Factorymethod\Contracts;
+namespace PedroVieira\FactoryMethod\Contracts;
 
 /**
  * Interface Product do padrão Factory Method.

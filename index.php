@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/vendor/autoload.php';
 
-use User\Factorymethod\Contracts\NotificationFactory;
-use User\Factorymethod\Factories\EmailNotificationFactory;
-use User\Factorymethod\Factories\PushNotificationFactory;
-use User\Factorymethod\Factories\SmsNotificationFactory;
+use PedroVieira\FactoryMethod\Contracts\NotificationFactory;
+use PedroVieira\FactoryMethod\Factories\EmailNotificationFactory;
+use PedroVieira\FactoryMethod\Factories\PushNotificationFactory;
+use PedroVieira\FactoryMethod\Factories\SmsNotificationFactory;
 
 /**
  * Código cliente: demonstra o padrão Factory Method em ação.

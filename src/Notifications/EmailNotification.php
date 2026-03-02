@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace User\Factorymethod\Notifications;
+namespace PedroVieira\FactoryMethod\Notifications;
 
-use User\Factorymethod\Contracts\Notification;
+use PedroVieira\FactoryMethod\Contracts\Notification;
 
 /**
  * Produto concreto: notificação via E-mail.
